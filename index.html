@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+    /* =========================
+   CSS RESET
+========================= */
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+body {
+    background-color: #1e1e1e;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: #2d2d2d;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav a {
+    color: #7CFC00;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: white;
+}
+
+
+/* =========================
+   LAYOUT
+========================= */
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #2d2d2d;
+    padding: 20px;
+    flex: 1;
+    border-radius: 10px;
+}
+
+
+/* =========================
+   IMAGES
+========================= */
+
+.game-image {
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+    /* CSS FILTER */
+    filter: grayscale(30%);
+
+    border-radius: 10px;
+
+    /* TRANSFORM */
+    transition: transform 0.3s ease;
+}
+
+.game-image:hover {
+    transform: scale(1.03);
+}
+
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h2 {
+    margin-bottom: 15px;
+    color: #7CFC00;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.citation {
+    font-size: 0.8rem;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    background-color: #7CFC00;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: white;
+}
+
+
+/* =========================
+   VIDEO SECTION
+========================= */
+
+.video-section {
+    text-align: center;
+    padding: 20px;
+}
+
+iframe {
+    width: 100%;
+    max-width: 700px;
+    border: none;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #2d2d2d;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   MEDIA QUERIES
+========================= */
+
+media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+}
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minecraft Fan Page</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Minecraft</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gameplay">Gameplay</a></li>
+                <li><a href="#video">Trailer</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="about" class="card">
+            <h2>About the Game</h2>
+
+            <img
+                src="minecraft.jpg"
+                alt="Minecraft inspired landscape"
+                class="game-image"
+            >
+
+            <p>
+                Minecraft is a sandbox game where players can explore,
+                build structures, survive enemies, and create their own worlds.
+            </p>
+
+            <p class="citation">
+                Image Source:
+                <a href="https://unsplash.com/" target="_blank">
+                    Unsplash
+                </a>
+            </p>
+        </section>
+
+        <section id="gameplay" class="card">
+            <h2>Gameplay Features</h2>
+
+            <ul>
+                <li>Creative building system</li>
+                <li>Open-world exploration</li>
+                <li>Survival mode challenges</li>
+                <li>Multiplayer servers</li>
+                <li>Crafting and mining</li>
+            </ul>
+
+            <button>Play Now</button>
+        </section>
+
+    </main>
+
+    <section id="video" class="video-section">
+        <h2>Official Trailer</h2>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/MmB9b5njVbA"
+            title="Minecraft Trailer"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <footer>
+        <p>Created for Web Design Assignment #10</p>
+    </footer>
+
+</body>
+</html>
